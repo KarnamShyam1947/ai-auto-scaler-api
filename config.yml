@@ -1,0 +1,12 @@
+prometheus:
+  url: http://172.17.0.1:9000
+  job_name: MyAppMetrics
+  application_name: My Spring Boot Application
+  duration_minutes: 5
+
+model:
+  path: artifacts/autoscaler_model.keras
+  config_path: artifacts/model_config.pkl
+  scaler_path: artifacts/scaler.pkl
+  feature_columns_path: artifacts/feature_columns.pkl
+  
